@@ -8,7 +8,11 @@ load_dotenv()
 
 st.title("📄 PDF Chatbot")
 
-client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
+
+client = OpenAI(
+    api_key=os.getenv("GROQ_API_KEY"),
+    base_url="https://api.groq.com/openai/v1"
+)
 
 # PDF upload
 uploaded_file = st.file_uploader("Upload a PDF", type="pdf")
