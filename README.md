@@ -5,7 +5,7 @@ LiveDemo "https://pdfchatbot-vc8kv3fj3i4mgzv72y6gy7.streamlit.app/"
 
 **Upload any PDF** — research papers, reports, contracts, textbooks
 **Natural language Q&A** — ask questions the way you'd talk to a human
-**Powered by LLaMA 3.3 70B** via Groq API — fast and accurate responses
+**Powered by "gpt-oss-120b** via Groq API — fast and accurate responses
 **Persistent chat history** — full conversation context within a session
 **Cached PDF processing** — re-queries the same document instantly
 **Clean Streamlit UI**— no setup needed for end users
