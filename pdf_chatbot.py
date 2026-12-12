@@ -50,12 +50,12 @@ if uploaded_file:
         with st.chat_message("assistant"):
             with st.spinner("Thinking..."):
                 response = client.chat.completions.create(
-                    model="llama-3.3-70b-versatile",
-                    messages=[
-                        {"role": "system", "content": f"Answer questions based on this PDF content:\n\n{pdf_text[:15000]}"},
-                        {"role": "user", "content": question}
-                    ]
-                )
+    model="openai/gpt-oss-120b",
+    messages=[
+        {"role": "system", "content": f"Answer questions based on this PDF content:\n\n{pdf_text[:15000]}"},
+    ] + st.session_state.messages
+)
+               
                 answer = response.choices[0].message.content
                 st.write(answer)
         st.session_state.messages.append({"role": "assistant", "content": answer})
